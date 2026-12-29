@@ -17,6 +17,6 @@ shownPlanets: [
 ]
 requirements: [
   castella-star-system-geodinium/3500
-  castella-star-system-geodic_stone/1000
+  castella-star-system-geodic-stone/1000
 ]
 category: effect
