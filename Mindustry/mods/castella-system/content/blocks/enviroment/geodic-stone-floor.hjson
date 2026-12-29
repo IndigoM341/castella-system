@@ -1,5 +1,5 @@
 type: Floor
 localizedName: "Geodic Stone"
 variants: 3
-mapColor: 6e737b
+mapColor: adadad
 wall: castella-star-system-geodic-stone-wall

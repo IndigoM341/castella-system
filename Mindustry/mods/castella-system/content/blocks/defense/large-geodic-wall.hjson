@@ -1,9 +1,12 @@
 type: Wall
-localizedName: "Large Geodic Wall"
+localizedName: "Large Geodinium Wall"
 description: "Heavy 2x2 defensive barrier constructed from compacted Geodinium."
 size: 2
 health: 1360
+shownPlanets: [
+  castella-star-system-misto
+]
 requirements: [
-  castella-star-system-geodic-stone/24
+  castella-star-system-geodinium/24
 ]
 category: defense

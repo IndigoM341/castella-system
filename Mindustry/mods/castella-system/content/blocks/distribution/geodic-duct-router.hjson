@@ -1,9 +1,11 @@
 type: DuctRouter
-localizedName: "Geodic Duct Router"
+localizedName: "Geodinium Duct Router"
 speed: 4.5
 health: 90
+shownPlanets: [
+  castella-star-system-misto
+]
 requirements: [
   castella-star-system-geodic-stone/3
 ]
 category: distribution
-research: castella-star-system-geodic-duct

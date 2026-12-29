@@ -1,5 +1,5 @@
 type: StaticWall
 localizedName: "Geodic Stone Wall"
 variants: 2
-mapColor: 4a4e54
+mapColor: 5c5b5b
 itemDrop: castella-star-system-geodic-stone

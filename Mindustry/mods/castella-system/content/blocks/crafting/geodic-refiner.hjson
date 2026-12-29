@@ -1,0 +1,24 @@
+type: GenericCrafter
+localizedName: "Geodic Refiner"
+description: "Compresses raw Geodic Ore into refined dark-purple Geodinium without requiring power."
+size: 2
+health: 280
+hasPower: false
+hasLiquids: false
+craftTime: 60
+craftEffect: smeltsmoke
+consumes: {
+  items: {
+    items: [
+      castella-star-system-geodic-stone/2
+    ]
+  }
+}
+outputItem: castella-star-system-geodinium/1
+shownPlanets: [
+  castella-star-system-misto
+]
+requirements: [
+  castella-star-system-geodic-stone/25
+]
+category: crafting

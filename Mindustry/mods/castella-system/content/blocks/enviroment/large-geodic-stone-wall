@@ -2,6 +2,6 @@ type: TallBlock
 localizedName: "Large Geodic Stone Wall"
 size: 2
 variants: 0
-mapColor: 3b3e44
+mapColor: 5c5b5b
 shadowAlpha: 0.65
 shadowOffset: -2.5

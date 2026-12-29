@@ -2,7 +2,7 @@ type: OreBlock
 localizedName: "Geodinium Deposit"
 itemDrop: castella-star-system-geodic-stone
 variants: 3
-mapColor: a0a8b5
+mapColor: 141414
 oreDefault: true
 oreThreshold: 0.81
 oreScale: 23.5

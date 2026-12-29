@@ -3,7 +3,9 @@ localizedName: "Tank Producer"
 description: "Assembles early-game ground units using compacted Geodinium."
 size: 3
 hasPower: false
-regionSuffix: -dark
+shownPlanets: [
+  castella-star-system-misto
+]
 plans: [
   {
     unit: dagger
@@ -14,7 +16,6 @@ plans: [
   }
 ]
 requirements: [
-  castella-star-system-geodic-stone/50
+  castella-star-system-geodinium/50
 ]
 category: units
-

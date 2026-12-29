@@ -1,0 +1,48 @@
+type: ItemTurret
+localizedName: "Shard"
+description: "Fires chipped fragments of Geodic Ore or refined Geodinium at nearby targets."
+size: 1
+health: 260
+reload: 24
+range: 115
+inaccuracy: 3
+rotateSpeed: 8
+shootSound: pew
+drawer: {
+  type: DrawTurret
+  basePrefix: "geodic-"
+}
+shownPlanets: [
+  castella-star-system-misto
+]
+ammoTypes: {
+  // 1. Geodic Ore (DMG:10 SPD:3.4 RLD:1.0 SHT:2)
+  castella-star-system-geodic-stone: {
+    type: BasicBulletType
+    speed: 3.4
+    lifetime: 35
+    damage: 10
+    width: 6
+    height: 8
+    frontColor: 6e737b
+    backColor: 26282e
+    ammoMultiplier: 2
+  }
+  // 2. Geodinium (DMG:16 SPD:4.0 RLD:1.25 SHT:4)
+  castella-star-system-geodinium: {
+    type: BasicBulletType
+    speed: 4.0
+    lifetime: 31
+    damage: 16
+    width: 7
+    height: 9
+    frontColor: 8f87f5
+    backColor: 483d9e
+    reloadMultiplier: 1.25
+    ammoMultiplier: 4
+  }
+}
+requirements: [
+  castella-star-system-geodic-stone/25
+]
+category: turret

@@ -1,6 +1,6 @@
-localizedName: "Geodinium"
-description: "Dense silicate stone harvested from Misto's crust and crystal caverns."
-color: 8b929e
+localizedName: "Geodic Ore"
+description: "Dense dark-purple mineral ore mined from Misto's crust. Can be refined into Geodinium."
+color: 26282e
 hardness: 1
 cost: 0.5
 alwaysUnlocked: true

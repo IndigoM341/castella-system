@@ -1,3 +1,5 @@
+let fiduiTeam = Team.get(5);
+
 const mistoGen = extend(PlanetGenerator, {
     // 1. Colors Misto's 3D globe (grey outer shell with latitude-banded crystal cracks)
     getColor(position) {
@@ -38,8 +40,8 @@ const mistoGen = extend(PlanetGenerator, {
         const vent = Vars.content.block("castella-star-system-geodic-vent");
         const boulder = Vars.content.block("castella-star-system-geodic-boulder");
         const geodiniumOre = Vars.content.block("castella-star-system-ore-geodic-stone") || Blocks.oreCopper;
-        const shatterCore = Vars.content.block("castella-star-system-shatter") || Blocks.coreShard;
-        const enemyTeam = Vars.fiduiTeam || Team.get(5);
+        const shatterCore = Vars.content.block("castella-star-system-core-shatter") || Blocks.coreShard;
+        const enemyTeam = fiduiTeam;
 
         let coreX = Math.floor(this.width / 2);
         let coreY = Math.floor(this.height / 2);
@@ -131,22 +133,45 @@ const mistoGen = extend(PlanetGenerator, {
 
 Events.on(ClientLoadEvent, () => {
     // 1. Configure the Fidui enemy faction with a green palette
-    const fidui = Team.get(5);
-    fidui.name = "Fidui";
-    fidui.color.set(Color.valueOf("2d936c"));
-    fidui.palette[0].set(Color.valueOf("74c69d"));
-    fidui.palette[1].set(Color.valueOf("2d936c"));
-    fidui.palette[2].set(Color.valueOf("1b4332"));
-    fidui.hasPalette = true;
+    fiduiTeam.name = "Fidui";
+    fiduiTeam.color.set(Color.valueOf("2d936c"));
+    fiduiTeam.palette[0].set(Color.valueOf("74c69d"));
+    fiduiTeam.palette[1].set(Color.valueOf("2d936c"));
+    fiduiTeam.palette[2].set(Color.valueOf("1b4332"));
+    fiduiTeam.hasPalette = true;
 
-    Vars.fiduiTeam = fidui;
+    // Register sprites/teams/team-Fidui.png as Fidui's UI icon & inline text emoji
+    const region = Core.atlas.find("castella-star-system-team-Fidui");
+    if (region && region.found()) {
+        Icon.icons.put("Fidui", new TextureRegionDrawable(region));
+
+        const code = 0xF8A0;
+        const glyph = new Packages.arc.graphics.g2d.Font.Glyph();
+        glyph.id = code;
+        glyph.srcX = 0;
+        glyph.srcY = 0;
+        glyph.width = 32;
+        glyph.height = 32;
+        glyph.u = region.u;
+        glyph.v = region.v2;
+        glyph.u2 = region.u2;
+        glyph.v2 = region.v;
+        glyph.xoffset = 0;
+        glyph.yoffset = -24;
+        glyph.xadvance = 34;
+        glyph.page = 0;
+
+        Fonts.def.getData().setGlyph(code, glyph);
+        Fonts.outline.getData().setGlyph(code, glyph);
+        fiduiTeam.emoji = String.fromCharCode(code);
+    }
 
     // 2. Assign Misto's generator & default Fidui wave rules
     const misto = Vars.content.planet("castella-star-system-misto");
     if (misto) {
         misto.generator = mistoGen;
         misto.ruleSetter = r => {
-            r.waveTeam = fidui;
+            r.waveTeam = fiduiTeam;
             r.waves = true;
             r.waveTimer = true;
 
@@ -158,5 +183,73 @@ Events.on(ClientLoadEvent, () => {
 
             r.spawns = Seq.with(daggerGroup);
         };
+    }
+
+    // 3. Build Misto's Tech Tree rooted on Core: Shatter
+    const shatter = Vars.content.block("castella-star-system-core-shatter");
+    const geodinium = Vars.content.item("castella-star-system-geodic-stone");
+    const drill = Vars.content.block("castella-star-system-geodic-drill");
+    const duct = Vars.content.block("castella-star-system-geodic-duct");
+    const router = Vars.content.block("castella-star-system-geodic-duct-router");
+    const bridge = Vars.content.block("castella-star-system-geodic-duct-bridge");
+    const container = Vars.content.block("castella-star-system-geodic-container");
+    const unloader = Vars.content.block("castella-star-system-geodic-unloader");
+    const pebble = Vars.content.block("castella-star-system-shard-turret");
+    const mortar = Vars.content.block("castella-star-system-geodic-mortar");
+    const wall = Vars.content.block("castella-star-system-geodic-wall");
+    const wallLarge = Vars.content.block("castella-star-system-geodic-wall-large");
+    const tankProd = Vars.content.block("castella-star-system-tank-producer");
+    const m1 = Vars.content.sector("castella-star-system-mission-1");
+    const m2 = Vars.content.sector("castella-star-system-mission-2");
+    const m3 = Vars.content.sector("castella-star-system-mission-3");
+
+    if (misto && shatter) {
+        misto.techTree = TechTree.nodeRoot("castella-star-system-misto", shatter, () => {
+            if (geodinium) TechTree.node(geodinium);
+
+            if (drill) {
+                TechTree.node(drill, () => {
+                    if (duct) {
+                        TechTree.node(duct, () => {
+                            if (router) {
+                                TechTree.node(router, () => {
+                                    if (bridge) TechTree.node(bridge);
+                                });
+                            }
+                        });
+                    }
+                    if (container) {
+                        TechTree.node(container, () => {
+                            if (unloader) TechTree.node(unloader);
+                        });
+                    }
+                });
+            }
+
+            if (pebble) {
+                TechTree.node(pebble, () => {
+                    if (mortar) TechTree.node(mortar);
+                    if (wall) {
+                        TechTree.node(wall, () => {
+                            if (wallLarge) TechTree.node(wallLarge);
+                        });
+                    }
+                });
+            }
+            if (tankProd) {
+                TechTree.node(tankProd, () => {
+                    TechTree.node(UnitTypes.dagger);
+                });
+            }
+            if (m1) {
+                TechTree.node(m1, () => {
+                    if (m2) {
+                        TechTree.node(m2, () => {
+                            if (m3) TechTree.node(m3);
+                        });
+                    }
+                });
+            }
+        });
     }
 });

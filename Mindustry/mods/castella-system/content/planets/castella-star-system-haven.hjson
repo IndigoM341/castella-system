@@ -15,7 +15,7 @@ alwaysUnlocked: true
 accessible: true
 visible: true
 startSector: 170
-defaultCore: castella-star-system-shatter
+defaultCore: castella-star-system-core-shatter
 atmosphereColor: 20c79a
 iconColor: 0d6e04
 atmosphereRadIn: 0.02

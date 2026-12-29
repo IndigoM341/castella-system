@@ -12,7 +12,7 @@ visible: true
 bloom: true
 allowLaunchToNumbered: true
 startSector: 15
-defaultCore: castella-star-system-shatter
+defaultCore: castella-star-system-core-shatter
 atmosphereColor: 7a8fa6
 iconColor: 818181
 atmosphereRadIn: 0.02
@@ -63,75 +63,5 @@ mesh: {
   scale: 1.4
   pow: 1.6
   mag: 0.14
-}
-techTree: {
-  node: castella-star-system-shatter
-  children: [
-    // 1. Resource Node (Geodinium)
-    {
-      node: castella-star-system-geodic-stone
-    }
-
-    // 2. Mining, Logistics & Storage Branch
-    {
-      node: castella-star-system-geodic-drill
-      children: [
-        {
-          node: castella-star-system-geodic-duct
-          children: [
-            {
-              node: castella-star-system-geodic-duct-router
-              children: [
-                {
-                  node: castella-star-system-geodic-duct-bridge
-                }
-              ]
-            }
-          ]
-        }
-        {
-          node: castella-star-system-geodic-container
-          children: [
-            {
-              node: castella-star-system-geodic-unloader
-            }
-          ]
-        }
-      ]
-    }
-
-    // 3. Ground Defense Branch (Walls & Turrets)
-    {
-      node: castella-star-system-shard-turret
-      children: [
-        {
-          node: castella-star-system-geodic-mortar
-        }
-        {
-          node: castella-star-system-geodic-wall
-          children: [
-            {
-              node: castella-star-system-geodic-wall-large
-            }
-          ]
-        }
-      ]
-    }
-
-    // 4. Campaign Sectors Branch (Surface Early Game)
-    {
-      node: castella-star-system-mission-1
-      children: [
-        {
-          node: castella-star-system-mission-2
-          children: [
-            {
-              node: castella-star-system-mission-3
-            }
-          ]
-        }
-      ]
-    }
-  ]
 }
 

@@ -16,6 +16,7 @@ shownPlanets: [
   castella-star-system-misto
 ]
 requirements: [
-  castella-star-system-geodic-stone/3500
+  castella-star-system-geodinium/3500
+  castella-star-system-geodic_stone/1000
 ]
 category: effect
