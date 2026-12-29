@@ -1,0 +1,12 @@
+type: Drill
+localizedName: "Geodic Drill"
+size: 2
+tier: 1
+drillTime: 360
+hasPower: false
+hasLiquids: false
+requirements: [
+  castella-star-system-geodic-stone/12
+]
+category: production
+research: castella-star-system-shatter

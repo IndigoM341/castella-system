@@ -1,0 +1,28 @@
+type: ItemTurret
+localizedName: "Pebble"
+description: "Fires chipped fragments of Geodinium at nearby targets."
+size: 1
+health: 260
+reload: 24
+range: 115
+inaccuracy: 3
+rotateSpeed: 8
+shootSound: pew
+drawer: { type: DrawTurret, basePrefix: "geodic-" }
+ammoTypes: {
+  castella-star-system-geodic-stone: {
+    type: BasicBulletType
+    speed: 3.5
+    lifetime: 35
+    damage: 11
+    width: 6
+    height: 8
+    frontColor: cbd2d9
+    backColor: 8b929e
+    ammoMultiplier: 2
+  }
+}
+requirements: [
+  castella-star-system-geodic-stone/25
+]
+category: turret

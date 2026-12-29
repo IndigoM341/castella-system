@@ -1,0 +1,6 @@
+localizedName: "Geodinium"
+description: "Dense silicate stone harvested from Misto's crust and crystal caverns."
+color: 8b929e
+hardness: 1
+cost: 0.5
+alwaysUnlocked: true

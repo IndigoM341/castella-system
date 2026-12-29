@@ -1,0 +1,9 @@
+type: DuctRouter
+localizedName: "Geodic Duct Router"
+speed: 4.5
+health: 90
+requirements: [
+  castella-star-system-geodic-stone/3
+]
+category: distribution
+research: castella-star-system-geodic-duct

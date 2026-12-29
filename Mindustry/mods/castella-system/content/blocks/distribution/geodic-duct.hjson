@@ -1,0 +1,9 @@
+type: Duct
+localizedName: "Geodic Duct"
+speed: 4.5
+health: 90
+requirements: [
+  castella-star-system-geodic-stone/1
+]
+category: distribution
+research: castella-star-system-shatter

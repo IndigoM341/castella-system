@@ -1,0 +1,20 @@
+type: UnitFactory
+localizedName: "Tank Producer"
+description: "Assembles early-game ground units using compacted Geodinium."
+size: 3
+hasPower: false
+regionSuffix: -dark
+plans: [
+  {
+    unit: dagger
+    requirements: [
+      castella-star-system-geodic-stone/35
+    ]
+    time: 720
+  }
+]
+requirements: [
+  castella-star-system-geodic-stone/50
+]
+category: units
+

@@ -1,0 +1,21 @@
+type: CoreBlock
+localizedName: "Core: Shatter"
+description: "An early-stage geode core built to withstand Misto's abrasive terrain."
+health: 1200
+itemCapacity: 4000
+size: 3
+unitType: alpha
+unitCapModifier: 8
+isFirstTier: true
+alwaysUnlocked: true
+incinerateNonBuildable: true
+requiresCoreZone: false
+shownPlanets: [
+  castella-star-system-danete
+  castella-star-system-haven
+  castella-star-system-misto
+]
+requirements: [
+  castella-star-system-geodic-stone/3500
+]
+category: effect

@@ -1,0 +1,8 @@
+type: Prop
+localizedName: "Geodic Boulder"
+variants: 2
+breakable: true
+alwaysReplace: true
+unitMoveBreakable: true
+mapColor: 7a818c
+customShadow: true

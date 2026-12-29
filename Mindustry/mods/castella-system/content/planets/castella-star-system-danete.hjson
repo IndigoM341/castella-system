@@ -1,0 +1,54 @@
+localizedName: "Danete"
+parent: castella-star-system-castella
+solarSystem: castella-star-system-castella
+generator: ErekirPlanetGenerator
+mesh: {
+  type: HexMesh
+  planet: castella-star-system-danete
+  divisions: 5
+}
+radius: 1
+sectorSize: 2
+orbitRadius: 12
+orbitTime: 1800
+alwaysUnlocked: true
+accessible: true
+visible: true
+startSector: 10
+defaultCore: castella-star-system-shatter
+atmosphereColor: ffc936
+iconColor: ba8c0d
+atmosphereRadIn: 0.02
+atmosphereRadOut: 0.3
+
+cloudMesh: {
+  type: MultiMesh
+  meshes: [
+    {
+      type: HexSkyMesh
+      planet: castella-star-system-danete
+      seed: 2
+      speed: 0.15
+      radius: 0.14
+      divisions: 5
+      color: eba768bf
+      octaves: 2
+      persistence: 0.42
+      scl: 1
+      thresh: 0.43
+    }
+    {
+      type: HexSkyMesh
+      planet: castella-star-system-danete
+      seed: 3
+      speed: 0.6
+      radius: 0.15
+      divisions: 5
+      color: ffd166bf
+      octaves: 2
+      persistence: 0.42
+      scl: 1.2
+      thresh: 0.45
+    }
+  ]
+}

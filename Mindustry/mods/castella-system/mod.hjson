@@ -1,0 +1,6 @@
+name: "castella-star-system"
+displayName: "Castella System"
+author: "JadeTheVessel"
+description: "Adds a custom star system. WIP"
+version: "alpha"
+minGameVersion: "160"

@@ -1,0 +1,8 @@
+type: SteamVent
+localizedName: "Geodic Vent"
+blendGroup: castella-star-system-geodic-stone-floor
+parent: castella-star-system-geodic-stone-floor
+variants: 2
+mapColor: 8b929e
+effect: ventSteam
+effectColor: d9e2ec

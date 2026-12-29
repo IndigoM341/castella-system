@@ -1,0 +1,137 @@
+localizedName: "Misto"
+parent: castella-star-system-castella
+solarSystem: castella-star-system-castella
+generator: SerpuloPlanetGenerator
+radius: 1.13
+sectorSize: 2
+orbitRadius: 30
+orbitTime: 5000
+alwaysUnlocked: true
+accessible: true
+visible: true
+bloom: true
+allowLaunchToNumbered: true
+startSector: 15
+defaultCore: castella-star-system-shatter
+atmosphereColor: 7a8fa6
+iconColor: 818181
+atmosphereRadIn: 0.02
+atmosphereRadOut: 0.25
+
+cloudMesh: {
+  type: MultiMesh
+  meshes: [
+    {
+      type: HexSkyMesh
+      planet: castella-star-system-misto
+      seed: 11
+      speed: 0.15
+      radius: 0.11
+      divisions: 5
+      color: cbd5e1bb
+      octaves: 2
+      persistence: 0.45
+      scl: 0.9
+      thresh: 0.42
+    }
+    {
+      type: HexSkyMesh
+      planet: castella-star-system-misto
+      seed: 1
+      speed: 0.5
+      radius: 0.13
+      divisions: 5
+      color: f1f5f9aa
+      octaves: 2
+      persistence: 0.45
+      scl: 1.1
+      thresh: 0.45
+    }
+  ]
+}
+
+mesh: {
+  type: NoiseMesh
+  planet: castella-star-system-misto
+  divisions: 6
+  seed: 42
+  radius: 1.13
+  color1: 6e737b
+  color2: 43464b
+  octaves: 4
+  persistence: 0.55
+  scale: 1.4
+  pow: 1.6
+  mag: 0.14
+}
+techTree: {
+  node: castella-star-system-shatter
+  children: [
+    // 1. Resource Node (Geodinium)
+    {
+      node: castella-star-system-geodic-stone
+    }
+
+    // 2. Mining, Logistics & Storage Branch
+    {
+      node: castella-star-system-geodic-drill
+      children: [
+        {
+          node: castella-star-system-geodic-duct
+          children: [
+            {
+              node: castella-star-system-geodic-duct-router
+              children: [
+                {
+                  node: castella-star-system-geodic-duct-bridge
+                }
+              ]
+            }
+          ]
+        }
+        {
+          node: castella-star-system-geodic-container
+          children: [
+            {
+              node: castella-star-system-geodic-unloader
+            }
+          ]
+        }
+      ]
+    }
+
+    // 3. Ground Defense Branch (Walls & Turrets)
+    {
+      node: castella-star-system-shard-turret
+      children: [
+        {
+          node: castella-star-system-geodic-mortar
+        }
+        {
+          node: castella-star-system-geodic-wall
+          children: [
+            {
+              node: castella-star-system-geodic-wall-large
+            }
+          ]
+        }
+      ]
+    }
+
+    // 4. Campaign Sectors Branch (Surface Early Game)
+    {
+      node: castella-star-system-mission-1
+      children: [
+        {
+          node: castella-star-system-mission-2
+          children: [
+            {
+              node: castella-star-system-mission-3
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+

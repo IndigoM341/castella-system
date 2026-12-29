@@ -1,0 +1,54 @@
+localizedName: "Haven"
+parent: castella-star-system-castella
+solarSystem: castella-star-system-castella
+generator: SerpuloPlanetGenerator
+mesh: {
+  type: HexMesh
+  planet: castella-star-system-haven
+  divisions: 6
+}
+radius: 1
+sectorSize: 3
+orbitRadius: 20
+orbitTime: 3200
+alwaysUnlocked: true
+accessible: true
+visible: true
+startSector: 170
+defaultCore: castella-star-system-shatter
+atmosphereColor: 20c79a
+iconColor: 0d6e04
+atmosphereRadIn: 0.02
+atmosphereRadOut: 0.3
+
+cloudMesh: {
+  type: MultiMesh
+  meshes: [
+    {
+      type: HexSkyMesh
+      planet: castella-star-system-haven
+      seed: 11
+      speed: 0.15
+      radius: 0.13
+      divisions: 5
+      color: 20c79abf
+      octaves: 2
+      persistence: 0.45
+      scl: 0.9
+      thresh: 0.38
+    }
+    {
+      type: HexSkyMesh
+      planet: castella-star-system-haven
+      seed: 1
+      speed: 0.6
+      radius: 0.16
+      divisions: 5
+      color: a7f3d0bf
+      octaves: 2
+      persistence: 0.45
+      scl: 1
+      thresh: 0.41
+    }
+  ]
+}

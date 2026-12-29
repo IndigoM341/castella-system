@@ -1,0 +1,10 @@
+type: DuctBridge
+localizedName: "Geodic Duct Bridge"
+speed: 4.5
+range: 4
+health: 90
+requirements: [
+  castella-star-system-geodic-stone/6
+]
+category: distribution
+research: castella-star-system-geodic-duct-router

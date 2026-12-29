@@ -1,0 +1,26 @@
+localizedName: "Castella"
+solarSystem: castella-star-system-castella
+radius: 4
+bloom: true
+accessible: false
+visible: true
+hasAtmosphere: false
+drawOrbit: false
+
+mesh: {
+  type: SunMesh
+  planet: castella-star-system-castella
+  divisions: 4
+  octaves: 5
+  persistence: 0.3
+  scl: 1.7
+  pow: 1.2
+  mag: 1
+  colorScale: 1.1
+  colors: [
+    ff7300
+    ffa600
+    fffb00
+    ff3700
+  ]
+}

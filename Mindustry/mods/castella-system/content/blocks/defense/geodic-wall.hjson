@@ -1,0 +1,9 @@
+type: Wall
+localizedName: "Geodic Wall"
+description: "Basic defensive barrier constructed from compacted Geodinium."
+size: 1
+health: 340
+requirements: [
+  castella-star-system-geodic-stone/6
+]
+category: defense
