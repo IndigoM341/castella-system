@@ -1,0 +1,38 @@
+Mindustry has crashed. How unfortunate.
+Version: release build 160.9 (Built December 21, 2026 18:17 PM)
+Date: December 28, 2026 23:18:22 PM
+OS: Windows 11 x64 (amd64)
+GL Version: OpenGL 4.6.0 / NVIDIA Corporation / NVIDIA GeForce RTX 4060 Laptop GPU/PCIe/SSE2 / 4.6.0 NVIDIA 546.18
+Java Version: 25.0.1
+Runtime Available Memory: 4022mb
+Cores: 12
+Mods: asthosus:1.7.5, castella-system:alpha 0.1, dimension-view:beta 1.01, eventide:[cyan] 0.4, exoprosopa:0.96, thoriumthoriumwalls:1.0, time-control:0.2
+
+
+java.lang.ArrayIndexOutOfBoundsException: Index 80003 out of bounds for length 80000
+	at arc.graphics.g3d.VertexBatch3D.color(VertexBatch3D.java:147)
+	at arc.graphics.g3d.VertexBatch3D.vertex(VertexBatch3D.java:198)
+	at mindustry.graphics.g3d.PlanetRenderer.lambda$renderOrbit$0(PlanetRenderer.java:177)
+	at arc.math.Angles.circleVectors(Angles.java:90)
+	at mindustry.graphics.g3d.PlanetRenderer.renderOrbit(PlanetRenderer.java:177)
+	at mindustry.graphics.g3d.PlanetRenderer.renderTransparent(PlanetRenderer.java:167)
+	at mindustry.graphics.g3d.PlanetRenderer.renderTransparent(PlanetRenderer.java:161)
+	at mindustry.graphics.g3d.PlanetRenderer.render(PlanetRenderer.java:108)
+	at mindustry.ui.dialogs.PlanetDialog$5.draw(PlanetDialog.java:717)
+	at arc.scene.Group.drawChildren(Group.java:125)
+	at arc.scene.Group.draw(Group.java:51)
+	at arc.scene.ui.layout.WidgetGroup.draw(WidgetGroup.java:142)
+	at arc.scene.Group.drawChildren(Group.java:109)
+	at arc.scene.ui.layout.Table.draw(Table.java:108)
+	at arc.scene.ui.Dialog.draw(Dialog.java:310)
+	at mindustry.ui.dialogs.PlanetDialog.draw(PlanetDialog.java:915)
+	at arc.scene.Group.drawChildren(Group.java:125)
+	at arc.scene.Group.draw(Group.java:51)
+	at arc.scene.Scene.draw(Scene.java:141)
+	at mindustry.core.UI.update(UI.java:168)
+	at arc.ApplicationCore.update(ApplicationCore.java:37)
+	at mindustry.ClientLauncher.update(ClientLauncher.java:259)
+	at arc.backend.sdl.SdlApplication.listen(SdlApplication.java:229)
+	at arc.backend.sdl.SdlApplication.loop(SdlApplication.java:217)
+	at arc.backend.sdl.SdlApplication.<init>(SdlApplication.java:58)
+	at mindustry.desktop.DesktopLauncher.main(DesktopLauncher.java:53)

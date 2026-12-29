@@ -1,0 +1,47 @@
+localizedName: "Misto"
+description: "A barren lifeless surface, with a secret beneath"
+
+# Hierarchy (links planet to your custom star)
+parent: castella
+solarSystem: castella-system
+
+radius: 1
+orbitRadius: 12
+orbitTime: 1800
+rotateTime: 300
+orbitOffset: 45
+drawOrbit: true
+
+accessible: true
+alwaysUnlocked: true
+visible: true
+startSector: 15
+sectorSize: 2
+allowLaunchToNumbered: true
+allowLaunchLoadout: true
+defaultCore: core-shard
+
+generator: {
+  type: SerpuloPlanetGenerator
+}
+
+mesh: [
+  {
+    type: NoiseMesh
+    planet: misto
+    seed: 42
+    divisions: 5
+    color1: 999e9d
+    color2: 6a6b6b
+    radius: 0.94
+    octaves: 3
+    persistence: 0.8
+    scale: 1.2
+    mag: 1.5
+  }
+]
+
+hasAtmosphere: true
+atmosphereColor: cafcf2
+atmosphereRadIn: 0.02
+atmosphereRadOut: 0.3

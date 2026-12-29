@@ -1,0 +1,30 @@
+localizedName: "Castella"
+description: "A bright yellow star hosting the Castella system."
+
+mesh: {
+  type: SunMesh
+  planet: castella
+  divisions: 4
+  octaves: 4
+  persistence: 0.6
+  scl: 2
+  pow: 1.2
+  mag: 0.5
+  colorScale: 1
+  colors: [
+    fff4b8
+    ffd56b
+    ff9e3b
+    e86a17
+  ]
+}
+
+solarSystem: castella-system
+orbitRadius: 0
+orbitTime: 1
+radius: 3
+accessible: false
+alwaysUnlocked: true
+bloom: true
+hasAtmosphere: false
+drawOrbit: false

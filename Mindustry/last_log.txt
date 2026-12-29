@@ -1,0 +1,621 @@
+[I] [Core] Initialized SDL v2.32.8
+[I] [Audio] Initialized SoLoud 20260903 using MiniAudio at 44100hz / 441 samples / 2 channels
+[I] [GL] Version: OpenGL 4.6.0 / NVIDIA Corporation / NVIDIA GeForce RTX 3060/PCIe/SSE2 / 4.6.0 NVIDIA 595.71
+[I] [GL] Max texture size: 32768
+[I] [GL] Using OpenGL 3 API.
+[I] [GL] Total available VRAM: 12.6 GB
+[I] [JAVA] Version: 25.0.1
+[I] [RAM] Available: 8.6 GB
+[I] [Mindustry] Version: 160.9
+[I] Loading mod: time-control
+[I] [lightgray]*cough* *cough* [][acid]MineDusty[] [white]is [][lightgray]*cough*[] [white]loaded
+[I] Loading mod: minedusty
+[I] Loading mod: evide
+[I] Loading mod: cryon
+[I] Loading mod: dimension-view
+[I] Loading mod: new-horizon
+[I] Loading mod: hemera
+[I] Loading mod: asthosus
+[I] Loading mod: moon mod
+[I] Loading mod: unitlanuch
+[I] Loading mod: azimut
+[I] Loading mod: achievements
+[E] rhino.JavaScriptException: Error: Module "planet" not found. (moon-mod/main.js#3)
+	at rhino.ScriptRuntime.throwError(ScriptRuntime.java:3939)
+	at rhino.module.Require.getModule(Require.java:346)
+	at rhino.module.Require.getExportedModuleInterface(Require.java:248)
+	at rhino.module.Require.call(Require.java:202)
+	at rhino.optimizer.OptRuntime.callName(OptRuntime.java:51)
+	at rhino.gen.moon_mod_main_js_18._c_anonymous_1(moon-mod/main.js:3)
+	at rhino.gen.moon_mod_main_js_18.call(moon-mod/main.js)
+	at rhino.optimizer.OptRuntime.call0(OptRuntime.java:15)
+	at rhino.gen.moon_mod_main_js_18._c_script_0(moon-mod/main.js:0)
+	at rhino.gen.moon_mod_main_js_18.call(moon-mod/main.js)
+	at rhino.ContextFactory.doTopCall(ContextFactory.java:328)
+	at rhino.ScriptRuntime.doTopCall(ScriptRuntime.java:3114)
+	at rhino.gen.moon_mod_main_js_18.call(moon-mod/main.js)
+	at rhino.gen.moon_mod_main_js_18.exec(moon-mod/main.js)
+	at rhino.Context.evaluateString(Context.java:989)
+	at mindustry.mod.Scripts.run(Scripts.java:100)
+	at mindustry.mod.Scripts.run(Scripts.java:90)
+	at mindustry.mod.Mods.lambda$loadScripts$32(Mods.java:818)
+	at arc.struct.Seq.each(Seq.java:207)
+	at mindustry.mod.Mods.eachEnabled(Mods.java:1014)
+	at mindustry.mod.Mods.loadScripts(Mods.java:807)
+	at mindustry.ClientLauncher.lambda$setup$4(ClientLauncher.java:170)
+	at arc.assets.AssetManager$1.loadSync(AssetManager.java:365)
+	at arc.assets.AssetLoadingTask.handleAsyncLoader(AssetLoadingTask.java:108)
+	at arc.assets.AssetLoadingTask.update(AssetLoadingTask.java:73)
+	at arc.assets.AssetManager.updateTask(AssetManager.java:622)
+	at arc.assets.AssetManager.update(AssetManager.java:471)
+	at arc.assets.AssetManager.update(AssetManager.java:496)
+	at mindustry.ClientLauncher.update(ClientLauncher.java:236)
+	at arc.backend.sdl.SdlApplication.listen(SdlApplication.java:229)
+	at arc.backend.sdl.SdlApplication.loop(SdlApplication.java:217)
+	at arc.backend.sdl.SdlApplication.<init>(SdlApplication.java:58)
+	at mindustry.desktop.DesktopLauncher.main(DesktopLauncher.java:53)
+
+[E] [moon-mod/main.js]: JavaScriptException: Error: Module "planet" not found. (moon-mod/main.js#3)
+[I] [gold]assets/bundles/generated_bundles.properties generated successfully!
+[I] New Horizon Loaded Complete: 2.2.1 | Cost Time: 5.57296 sec.
+[W] [abrasive-miner.json]: Unknown field 'consumes' for class 'Drill'
+[W] [avlis-plant.json]: Unknown field 'displayEfficiency' for class 'GenericCrafter'
+[W] [carbon-capture.json]: Unknown field 'displayEfficiency' for class 'GenericCrafter'
+[W] [carbon-electrolyzer.json]: Unknown field 'displayEfficiency' for class 'GenericCrafter'
+[W] [floor-gravel.json]: Unknown field 'tier' for class 'Floor'
+[W] [fracture.json]: Unknown field 'shotSpread' for class 'ShootSpread'
+[W] [friction-miner.json]: Unknown field 'consumes' for class 'Drill'
+[W] [glass-kiln.json]: Unknown field 'displayEfficiency' for class 'GenericCrafter'
+[W] [hemera.hjson]: Unknown field 'allowWaveSimulation' for class 'Planet'
+[W] [iron-crucible.json]: Unknown field 'displayEfficiency' for class 'GenericCrafter'
+[W] [iron-smelter.json]: Unknown field 'displayEfficiency' for class 'GenericCrafter'
+[W] [medium-windmill.json]: Unknown field 'consumes' for class 'ConsumeGenerator'
+[W] [nuclear-reactor.json]: Unknown field 'effectChance' for class 'NuclearReactor'
+[W] [nuclear-reactor.json]: Unknown field 'generateEffect' for class 'NuclearReactor'
+[W] [ore-perchlorate.json]: Unknown field 'tier' for class 'OreBlock'
+[W] [ore-quartz.json]: Unknown field 'tier' for class 'OreBlock'
+[W] [overflow-vacuum-pipe.hjson]: Unknown field 'bridgeReplacement' for class 'OverflowDuct'
+[W] [oxidizer-mixer.json]: Unknown field 'displayEfficiency' for class 'GenericCrafter'
+[W] [power-pylon.json]: Unknown field 'powerCapacity' for class 'PowerNode'
+[W] [quartz-sand.json]: Unknown field 'tier' for class 'Floor'
+[W] [rusty-stone.json]: Unknown field 'tier' for class 'Floor'
+[W] [shrapnel.json]: Unknown field 'shotSpread' for class 'ShootSpread'
+[W] [silicon-refiner.json]: Unknown field 'displayEfficiency' for class 'GenericCrafter'
+[W] [small-windmill.json]: Unknown field 'consumes' for class 'ConsumeGenerator'
+[W] [spherules.json]: Unknown field 'tier' for class 'OreBlock'
+[W] [stainless-steel-foundry.json]: Unknown field 'displayEfficiency' for class 'GenericCrafter'
+[W] [steel-foundry.json]: Unknown field 'displayEfficiency' for class 'GenericCrafter'
+[W] [underflow-vacuum-pipe.hjson]: Unknown field 'bridgeReplacement' for class 'OverflowDuct'
+[W] [uranium-steel-forge.json]: Unknown field 'displayEfficiency' for class 'GenericCrafter'
+[W] [24x-01-cortex.hjson]: Unknown field 'under' for class 'Weapon'
+[W] [barite-elder.hjson]: Unknown field 'growthProgress' for class 'RegionPart'
+[W] [barite-elder.hjson]: Unknown field 'splashPierce' for class 'BasicBulletType'
+[W] [barite-elder.hjson]: Unknown field 'splashPierce' for class 'BasicBulletType'
+[W] [barite-scourge.hjson]: Unknown field 'type' for class 'LiquidBulletType'
+[W] [barite-scourge.hjson]: Unknown field 'type' for class 'LiquidBulletType'
+[W] [barite-tempest.hjson]: Unknown field 'splashPierce' for class 'BasicBulletType'
+[W] [mushroom-cap.hjson]: Unknown field 'attribute' for class 'TreeBlock'
+[W] [ATG.hjson]: Unknown field 'flameRadius' for class 'DrawCrucibleFlame'
+[W] [Alectro.hjson]: Unknown field 'burstSpacing' for class 'PowerTurret'
+[W] [Alectro.hjson]: Unknown field 'shots' for class 'PowerTurret'
+[W] [Alectro.hjson]: Unknown field 'recoilAmount' for class 'PowerTurret'
+[W] [Defragmentation.hjson]: Unknown field 'burstSpacing' for class 'PowerTurret'
+[W] [Defragmentation.hjson]: Unknown field 'shots' for class 'PowerTurret'
+[W] [Defragmentation.hjson]: Unknown field 'recoilAmount' for class 'PowerTurret'
+[W] [Defragmentation.hjson]: Unknown field 'firstShotDelay' for class 'LaserBulletType'
+[W] [Defragmentation.hjson]: Unknown field 'shotDelay' for class 'LaserBulletType'
+[W] [Dragonfly.hjson]: Unknown field 'drawOutlines' for class 'ItemTurret'
+[W] [Dragonfly.hjson]: Unknown field 'burstSpacing' for class 'ItemTurret'
+[W] [Dragonfly.hjson]: Unknown field 'shots' for class 'ItemTurret'
+[W] [Dragonfly.hjson]: Unknown field 'recoilAmount' for class 'ItemTurret'
+[W] Audio file not found: sounds/shootAltLong (.mp3 or .ogg)
+[W] [Dragonfly.hjson]: Unknown field 'heigth' for class 'BasicBulletType'
+[W] [Fortress-music.hjson]: Unknown field 'isAir' for class 'LogicBlock'
+[W] [Fortressspeaker.hjson]: Unknown field 'pause' for class 'GenericCrafter'
+[W] [Frostbite.hjson]: Unknown field 'recoilAmount' for class 'LaserTurret'
+[W] [Frostbite.hjson]: Unknown field 'restitution' for class 'LaserTurret'
+[W] [Getharspeaker.hjson]: Unknown field 'pause' for class 'GenericCrafter'
+[W] [Ghetar-music.hjson]: Unknown field 'isAir' for class 'LogicBlock'
+[W] [Gheţar.hjson]: Unknown field 'hiddenItems' for class 'Planet'
+[W] [Leech.hjson]: Unknown field 'burstSpacing' for class 'ContinuousTurret'
+[W] [Leech.hjson]: Unknown field 'shots' for class 'ContinuousTurret'
+[W] [Leech.hjson]: Unknown field 'recoilAmount' for class 'ContinuousTurret'
+[W] [Leech.hjson]: Unknown field 'length' for class 'PointLaserBulletType'
+[W] [Leech.hjson]: Unknown field 'width' for class 'PointLaserBulletType'
+[W] [MoonRay.hjson]: Unknown field 'burstSpacing' for class 'PowerTurret'
+[W] [MoonRay.hjson]: Unknown field 'shots' for class 'PowerTurret'
+[W] [MoonRay.hjson]: Unknown field 'recoilAmount' for class 'PowerTurret'
+[W] [MoonRay.hjson]: Unknown field 'type' for class 'ParticleEffect'
+[W] [Pike.hjson]: Unknown field 'burstSpacing' for class 'PowerTurret'
+[W] [Pike.hjson]: Unknown field 'shots' for class 'PowerTurret'
+[W] [Pike.hjson]: Unknown field 'recoilAmount' for class 'PowerTurret'
+[W] [Restart-missle.hjson]: Unknown field 'shootEffect' for class 'Weapon'
+[W] [Restart-missle.hjson]: Unknown field 'despawnHit' for class 'Weapon'
+[W] [Restart-missle.hjson]: Unknown field 'despawnEffect' for class 'Weapon'
+[W] [Restart.hjson]: Unknown field 'burstSpacing' for class 'ItemTurret'
+[W] [Restart.hjson]: Unknown field 'shots' for class 'ItemTurret'
+[W] [Restart.hjson]: Unknown field 'smoothReloadSpeed' for class 'ItemTurret'
+[W] [Restart.hjson]: Unknown field 'hidden' for class 'ItemTurret'
+[W] [Solar-music.hjson]: Unknown field 'isAir' for class 'LogicBlock'
+[W] [Solarspeaker.hjson]: Unknown field 'pause' for class 'GenericCrafter'
+[W] [Stinger.hjson]: Unknown field 'shots' for class 'ItemTurret'
+[W] [Stinger.hjson]: Unknown field 'spread' for class 'ItemTurret'
+[W] [Stinger.hjson]: Unknown field 'recoilAmount' for class 'ItemTurret'
+[W] [Stinger.hjson]: Unknown field 'restitution' for class 'ItemTurret'
+[W] Audio file not found: sounds/shotgun (.mp3 or .ogg)
+[W] [Stormer.hjson]: Unknown field 'basePrefix' for class 'ItemTurret'
+[W] [Tide.hjson]: Unknown field 'spread' for class 'ShootPattern'
+[W] [Zap.hjson]: Unknown field 'burstSpacing' for class 'ItemTurret'
+[W] [Zap.hjson]: Unknown field 'shots' for class 'ItemTurret'
+[W] [Zap.hjson]: Unknown field 'recoilAmount' for class 'ItemTurret'
+[W] [Zilo.hjson]: Unknown field 'hiddenItems' for class 'Planet'
+[W] [aerogel-factory.hjson]: Unknown field 'suffix' for class 'DrawLiquidTile'
+[W] [aerogel.hjson]: Unknown field 'type' for class 'Item'
+[W] [aluminium-foundry.hjson]: Unknown field 'generateEffectRange' for class 'GenericCrafter'
+[W] [aluminium-foundry.hjson]: Unknown field 'effectChance' for class 'GenericCrafter'
+[W] [aluminium-foundry.hjson]: Unknown field 'generateEffect' for class 'GenericCrafter'
+[W] [aluminium.hjson]: Unknown field 'type' for class 'Item'
+[W] [arcalith-mixer.hjson]: Unknown field 'suffix' for class 'DrawLiquidTile'
+[W] [arcalith-synthesizer.hjson]: Unknown field 'suffix' for class 'DrawLiquidTile'
+[W] [arcalith.hjson]: Unknown field 'cache' for class 'Liquid'
+[W] [arcanite.hjson]: Unknown field 'type' for class 'Item'
+[W] [arcanthium-missile.hjson]: Unknown field 'shootEffect' for class 'Weapon'
+[W] [arcanthium-missile.hjson]: Unknown field 'despawnHit' for class 'Weapon'
+[W] [arcanthium-missile.hjson]: Unknown field 'despawnEffect' for class 'Weapon'
+[W] Audio file not found: sounds/spark (.mp3 or .ogg)
+[W] [arcanthium.hjson]: Unknown field 'type' for class 'Item'
+[W] [axoflare.hjson]: Colors should strings, not numbers. Make sure you have quotes around the value, or they will not be parsed correctly: 'colorTo: 2.18e20'
+[W] Audio file not found: sounds/railgun (.mp3 or .ogg)
+[W] Audio file not found: sounds/lasercharge2 (.mp3 or .ogg)
+[W] [axoflare5.hjson]: Unknown field 'heigth' for class 'BasicBulletType'
+[W] Audio file not found: sounds/drill (.mp3 or .ogg)
+[W] [bauxite.hjson]: Unknown field 'type' for class 'Item'
+[W] [burner.hjson]: Unknown field 'consumeEffect' for class 'Incinerator'
+[W] [burner.hjson]: Unknown field 'power' for class 'Incinerator'
+[W] [charged neptunium.hjson]: Unknown field 'type' for class 'Item'
+[W] Audio file not found: sounds/missile (.mp3 or .ogg)
+[W] [cryo-missile.hjson]: Unknown field 'shootEffect' for class 'Weapon'
+[W] [cryo-missile.hjson]: Unknown field 'despawnHit' for class 'Weapon'
+[W] [cryo-missile.hjson]: Unknown field 'despawnEffect' for class 'Weapon'
+[W] Audio file not found: sounds/bang (.mp3 or .ogg)
+[W] [cryoflare4.hjson]: Unknown field 'colors' for class 'BasicBulletType'
+[W] [cryoflare4.hjson]: Unknown field 'collidesFloor' for class 'BasicBulletType'
+[W] Audio file not found: sounds/missileSmall (.mp3 or .ogg)
+[W] Audio file not found: sounds/artillery (.mp3 or .ogg)
+[W] [cryogenic-generator.hjson]: Unknown field 'suffix' for class 'DrawLiquidTile'
+[W] [cryogenium-missile.hjson]: Unknown field 'shootEffect' for class 'Weapon'
+[W] [cryogenium-missile.hjson]: Unknown field 'despawnHit' for class 'Weapon'
+[W] [cryogenium-missile.hjson]: Unknown field 'despawnEffect' for class 'Weapon'
+[W] [cryogenium.hjson]: Unknown field 'type' for class 'Item'
+[W] [cryomech.hjson]: Unknown field 'mechStepShake' for class 'UnitType'
+[W] [cryomech.hjson]: Unknown field 'explodeRange' for class 'BasicBulletType'
+[W] [cryomech2.hjson]: Unknown field 'mechStepShake' for class 'UnitType'
+[W] [cryomech2.hjson]: Unknown field 'explodeRange' for class 'BasicBulletType'
+[W] [cryomech3.hjson]: Unknown field 'mechStepShake' for class 'UnitType'
+[W] Audio file not found: sounds/mediumCannon (.mp3 or .ogg)
+[W] Audio file not found: sounds/largeCannon (.mp3 or .ogg)
+[W] Audio file not found: sounds/lasershoot (.mp3 or .ogg)
+[W] [cryospider4.hjson]: Unknown field 'shots' for class 'Weapon'
+[W] Audio file not found: sounds/beam (.mp3 or .ogg)
+[W] Audio file not found: sounds/bolt (.mp3 or .ogg)
+[W] [diamond.hjson]: Unknown field 'type' for class 'Item'
+[W] Audio file not found: sounds/clockwork (.mp3 or .ogg)
+[W] [excisionflare.hjson]: Unknown field 'speed' for class 'Weapon'
+[W] [flame-missile.hjson]: Unknown field 'collidesGround' for class 'UnitType'
+[W] [flame-missile.hjson]: Unknown field 'shootEffect' for class 'Weapon'
+[W] [flame-missile.hjson]: Unknown field 'despawnHit' for class 'Weapon'
+[W] [flame-missile.hjson]: Unknown field 'despawnEffect' for class 'Weapon'
+[W] [frozen-message.hjson]: Unknown field 'instructionsPerTick' for class 'MessageBlock'
+[W] [heater.hjson]: Unknown field 'suffix' for class 'DrawLiquidTile'
+[W] Audio file not found: sounds/windhowl (.mp3 or .ogg)
+[W] [ice-shard.hjson]: Unknown field 'type' for class 'Item'
+[W] Audio file not found: sounds/hum (.mp3 or .ogg)
+[W] [ionized-xenon.hjson]: Unknown field 'cache' for class 'Liquid'
+[W] [ionized-xenon.hjson]: Unknown field 'parent' for class 'Liquid'
+[W] [moonstone-missile.hjson]: Unknown field 'shootEffect' for class 'Weapon'
+[W] [moonstone-missile.hjson]: Unknown field 'despawnHit' for class 'Weapon'
+[W] [moonstone-missile.hjson]: Unknown field 'despawnEffect' for class 'Weapon'
+[W] [moonstone.hjson]: Unknown field 'type' for class 'Item'
+[W] [payload-constructor.hjson]: Unknown field 'craftEffect' for class 'Constructor'
+[W] [payload-constructor.hjson]: Unknown field 'updateEffect' for class 'Constructor'
+[W] [pin.hjson]: Unknown field 'burstSpacing' for class 'ItemTurret'
+[W] [pin.hjson]: Unknown field 'shots' for class 'ItemTurret'
+[W] [pin.hjson]: Unknown field 'recoilAmount' for class 'ItemTurret'
+[W] [pin.hjson]: Unknown field 'explodeRange' for class 'BasicBulletType'
+[W] [reinforced-cryofabric.hjson]: Unknown field 'type' for class 'Item'
+[W] [repair-field.hjson]: Unknown field 'phase' for class 'MendProjector'
+[W] [repair-field.hjson]: Unknown field 'color' for class 'MendProjector'
+[W] [resotank6.hjson]: Unknown field 'collidesFloor' for class 'BasicBulletType'
+[W] [salmon.hjson]: Unknown field 'hitsize' for class 'UnitType'
+[W] [shield.hjson]: Unknown field 'hidden' for class 'BaseShield'
+[W] [xenon.hjson]: Unknown field 'cache' for class 'Liquid'
+[W] [xenon.hjson]: Unknown field 'parent' for class 'Liquid'
+[W] [yttrium.hjson]: Unknown field 'type' for class 'Item'
+[W] [yttrium.hjson]: Unknown field 'hiddenOnPlanets' for class 'Item'
+[W] [inverted-cobalt-overflow-gate.hjson]: Unknown field 'research' for class 'OverflowDuct'
+[W] Content 'core-glint' isn't in the tech tree, but 'hemera-stalk' requires it to be researched.
+[W] Content '' isn't in the tech tree, but 'unitlanuch-发射台' requires it to be researched.
+[W] Content '' isn't in the tech tree, but 'unitlanuch-接收台' requires it to be researched.
+[W] Sprite 'eror' in mod 'moon-mod' attempts to override a non-existent sprite.
+[I] ObjMesh: loading models/ship.obj
+[I] ObjMesh: loaded 5 materials from ship.mtl
+[I] ObjMesh: 3572 vertices, 6864 triangles
+[W] Consumer using buffered power: hemera-pipeline-junction. Disabling buffered power.
+[W] Consumer using buffered power: hemera-pipeline. Disabling buffered power.
+[I] ObjMesh: loading models/ship.obj
+[I] ObjMesh: loaded 5 materials from ship.mtl
+[I] ObjMesh: 3572 vertices, 6864 triangles
+[E] Failed to generate preview!: java.io.IOException: Error reading region "preview_map".
+	at mindustry.io.SaveFileReader.readRegion(SaveFileReader.java:93)
+	at mindustry.io.MapIO.generatePreview(MapIO.java:113)
+	at mindustry.maps.Maps.createNewPreview(Maps.java:422)
+	at mindustry.maps.Maps.lambda$createAllPreviews$14(Maps.java:408)
+	at arc.util.TaskQueue.run(TaskQueue.java:17)
+	at arc.backend.sdl.SdlApplication.loop(SdlApplication.java:219)
+	at arc.backend.sdl.SdlApplication.<init>(SdlApplication.java:58)
+	at mindustry.desktop.DesktopLauncher.main(DesktopLauncher.java:53)
+Caused by: java.lang.IndexOutOfBoundsException
+	at java.base/java.nio.Buffer$1.apply(Unknown Source)
+	at java.base/java.nio.Buffer$1.apply(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions$4.apply(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions$4.apply(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Unknown Source)
+	at java.base/java.nio.Buffer.checkIndex(Unknown Source)
+	at java.base/java.nio.DirectByteBuffer.putInt(Unknown Source)
+	at arc.graphics.Pixmap.setRaw(Pixmap.java:628)
+	at mindustry.io.MapIO$2.setBlock(MapIO.java:103)
+	at mindustry.io.SaveVersion.readMap(SaveVersion.java:391)
+	at mindustry.io.MapIO.lambda$generatePreview$1(MapIO.java:113)
+	at mindustry.io.SaveFileReader.lambda$readRegion$0(SaveFileReader.java:91)
+	at mindustry.io.SaveFileReader.readChunk(SaveFileReader.java:137)
+	at mindustry.io.SaveFileReader.readRegion(SaveFileReader.java:91)
+	... 7 more
+
+[E] Failed to generate preview!: java.io.IOException: Error reading region "preview_map".
+	at mindustry.io.SaveFileReader.readRegion(SaveFileReader.java:93)
+	at mindustry.io.MapIO.generatePreview(MapIO.java:113)
+	at mindustry.maps.Maps.createNewPreview(Maps.java:422)
+	at mindustry.maps.Maps.lambda$createAllPreviews$14(Maps.java:408)
+	at arc.util.TaskQueue.run(TaskQueue.java:17)
+	at arc.backend.sdl.SdlApplication.loop(SdlApplication.java:219)
+	at arc.backend.sdl.SdlApplication.<init>(SdlApplication.java:58)
+	at mindustry.desktop.DesktopLauncher.main(DesktopLauncher.java:53)
+Caused by: java.lang.IndexOutOfBoundsException
+	at java.base/java.nio.Buffer$1.apply(Unknown Source)
+	at java.base/java.nio.Buffer$1.apply(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions$4.apply(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions$4.apply(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Unknown Source)
+	at java.base/java.nio.Buffer.checkIndex(Unknown Source)
+	at java.base/java.nio.DirectByteBuffer.putInt(Unknown Source)
+	at arc.graphics.Pixmap.setRaw(Pixmap.java:628)
+	at mindustry.io.MapIO$2.setBlock(MapIO.java:103)
+	at mindustry.io.SaveVersion.readMap(SaveVersion.java:391)
+	at mindustry.io.MapIO.lambda$generatePreview$1(MapIO.java:113)
+	at mindustry.io.SaveFileReader.lambda$readRegion$0(SaveFileReader.java:91)
+	at mindustry.io.SaveFileReader.readChunk(SaveFileReader.java:137)
+	at mindustry.io.SaveFileReader.readRegion(SaveFileReader.java:91)
+	... 7 more
+
+[E] Failed to generate preview!: java.io.IOException: Error reading region "preview_map".
+	at mindustry.io.SaveFileReader.readRegion(SaveFileReader.java:93)
+	at mindustry.io.MapIO.generatePreview(MapIO.java:113)
+	at mindustry.maps.Maps.createNewPreview(Maps.java:422)
+	at mindustry.maps.Maps.lambda$createAllPreviews$14(Maps.java:408)
+	at arc.util.TaskQueue.run(TaskQueue.java:17)
+	at arc.backend.sdl.SdlApplication.loop(SdlApplication.java:219)
+	at arc.backend.sdl.SdlApplication.<init>(SdlApplication.java:58)
+	at mindustry.desktop.DesktopLauncher.main(DesktopLauncher.java:53)
+Caused by: java.lang.IndexOutOfBoundsException
+	at java.base/java.nio.Buffer$1.apply(Unknown Source)
+	at java.base/java.nio.Buffer$1.apply(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions$4.apply(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions$4.apply(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Unknown Source)
+	at java.base/java.nio.Buffer.checkIndex(Unknown Source)
+	at java.base/java.nio.DirectByteBuffer.putInt(Unknown Source)
+	at arc.graphics.Pixmap.setRaw(Pixmap.java:628)
+	at mindustry.io.MapIO$2.setBlock(MapIO.java:103)
+	at mindustry.io.SaveVersion.readMap(SaveVersion.java:391)
+	at mindustry.io.MapIO.lambda$generatePreview$1(MapIO.java:113)
+	at mindustry.io.SaveFileReader.lambda$readRegion$0(SaveFileReader.java:91)
+	at mindustry.io.SaveFileReader.readChunk(SaveFileReader.java:137)
+	at mindustry.io.SaveFileReader.readRegion(SaveFileReader.java:91)
+	... 7 more
+
+[E] Failed to generate preview!: java.io.IOException: Error reading region "preview_map".
+	at mindustry.io.SaveFileReader.readRegion(SaveFileReader.java:93)
+	at mindustry.io.MapIO.generatePreview(MapIO.java:113)
+	at mindustry.maps.Maps.createNewPreview(Maps.java:422)
+	at mindustry.maps.Maps.lambda$createAllPreviews$14(Maps.java:408)
+	at arc.util.TaskQueue.run(TaskQueue.java:17)
+	at arc.backend.sdl.SdlApplication.loop(SdlApplication.java:219)
+	at arc.backend.sdl.SdlApplication.<init>(SdlApplication.java:58)
+	at mindustry.desktop.DesktopLauncher.main(DesktopLauncher.java:53)
+Caused by: java.lang.IndexOutOfBoundsException
+	at java.base/java.nio.Buffer$1.apply(Unknown Source)
+	at java.base/java.nio.Buffer$1.apply(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions$4.apply(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions$4.apply(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Unknown Source)
+	at java.base/java.nio.Buffer.checkIndex(Unknown Source)
+	at java.base/java.nio.DirectByteBuffer.putInt(Unknown Source)
+	at arc.graphics.Pixmap.setRaw(Pixmap.java:628)
+	at mindustry.io.MapIO$2.setBlock(MapIO.java:103)
+	at mindustry.io.SaveVersion.readMap(SaveVersion.java:391)
+	at mindustry.io.MapIO.lambda$generatePreview$1(MapIO.java:113)
+	at mindustry.io.SaveFileReader.lambda$readRegion$0(SaveFileReader.java:91)
+	at mindustry.io.SaveFileReader.readChunk(SaveFileReader.java:137)
+	at mindustry.io.SaveFileReader.readRegion(SaveFileReader.java:91)
+	... 7 more
+
+[E] Failed to generate preview!: java.io.IOException: Error reading region "preview_map".
+	at mindustry.io.SaveFileReader.readRegion(SaveFileReader.java:93)
+	at mindustry.io.MapIO.generatePreview(MapIO.java:113)
+	at mindustry.maps.Maps.createNewPreview(Maps.java:422)
+	at mindustry.maps.Maps.lambda$createAllPreviews$14(Maps.java:408)
+	at arc.util.TaskQueue.run(TaskQueue.java:17)
+	at arc.backend.sdl.SdlApplication.loop(SdlApplication.java:219)
+	at arc.backend.sdl.SdlApplication.<init>(SdlApplication.java:58)
+	at mindustry.desktop.DesktopLauncher.main(DesktopLauncher.java:53)
+Caused by: java.lang.IndexOutOfBoundsException
+	at java.base/java.nio.Buffer$1.apply(Unknown Source)
+	at java.base/java.nio.Buffer$1.apply(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions$4.apply(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions$4.apply(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Unknown Source)
+	at java.base/java.nio.Buffer.checkIndex(Unknown Source)
+	at java.base/java.nio.DirectByteBuffer.putInt(Unknown Source)
+	at arc.graphics.Pixmap.setRaw(Pixmap.java:628)
+	at mindustry.io.MapIO$2.setBlock(MapIO.java:103)
+	at mindustry.io.SaveVersion.readMap(SaveVersion.java:391)
+	at mindustry.io.MapIO.lambda$generatePreview$1(MapIO.java:113)
+	at mindustry.io.SaveFileReader.lambda$readRegion$0(SaveFileReader.java:91)
+	at mindustry.io.SaveFileReader.readChunk(SaveFileReader.java:137)
+	at mindustry.io.SaveFileReader.readRegion(SaveFileReader.java:91)
+	... 7 more
+
+[E] Failed to generate preview!: java.io.IOException: Error reading region "preview_map": read length mismatch. Expected: 249793; Actual: 249725
+	at mindustry.io.SaveFileReader.readRegion(SaveFileReader.java:97)
+	at mindustry.io.MapIO.generatePreview(MapIO.java:113)
+	at mindustry.maps.Maps.createNewPreview(Maps.java:422)
+	at mindustry.maps.Maps.lambda$createAllPreviews$14(Maps.java:408)
+	at arc.util.TaskQueue.run(TaskQueue.java:17)
+	at arc.backend.sdl.SdlApplication.loop(SdlApplication.java:219)
+	at arc.backend.sdl.SdlApplication.<init>(SdlApplication.java:58)
+	at mindustry.desktop.DesktopLauncher.main(DesktopLauncher.java:53)
+
+[E] Failed to generate preview!: java.io.IOException: Error reading region "preview_map".
+	at mindustry.io.SaveFileReader.readRegion(SaveFileReader.java:93)
+	at mindustry.io.MapIO.generatePreview(MapIO.java:113)
+	at mindustry.maps.Maps.createNewPreview(Maps.java:422)
+	at mindustry.maps.Maps.lambda$createAllPreviews$14(Maps.java:408)
+	at arc.util.TaskQueue.run(TaskQueue.java:17)
+	at arc.backend.sdl.SdlApplication.loop(SdlApplication.java:219)
+	at arc.backend.sdl.SdlApplication.<init>(SdlApplication.java:58)
+	at mindustry.desktop.DesktopLauncher.main(DesktopLauncher.java:53)
+Caused by: java.lang.IndexOutOfBoundsException
+	at java.base/java.nio.Buffer$1.apply(Unknown Source)
+	at java.base/java.nio.Buffer$1.apply(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions$4.apply(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions$4.apply(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Unknown Source)
+	at java.base/java.nio.Buffer.checkIndex(Unknown Source)
+	at java.base/java.nio.DirectByteBuffer.putInt(Unknown Source)
+	at arc.graphics.Pixmap.setRaw(Pixmap.java:628)
+	at mindustry.io.MapIO$2.setBlock(MapIO.java:103)
+	at mindustry.io.SaveVersion.readMap(SaveVersion.java:391)
+	at mindustry.io.MapIO.lambda$generatePreview$1(MapIO.java:113)
+	at mindustry.io.SaveFileReader.lambda$readRegion$0(SaveFileReader.java:91)
+	at mindustry.io.SaveFileReader.readChunk(SaveFileReader.java:137)
+	at mindustry.io.SaveFileReader.readRegion(SaveFileReader.java:91)
+	... 7 more
+
+[E] Failed to generate preview!: java.io.IOException: Error reading region "preview_map".
+	at mindustry.io.SaveFileReader.readRegion(SaveFileReader.java:93)
+	at mindustry.io.MapIO.generatePreview(MapIO.java:113)
+	at mindustry.maps.Maps.createNewPreview(Maps.java:422)
+	at mindustry.maps.Maps.lambda$createAllPreviews$14(Maps.java:408)
+	at arc.util.TaskQueue.run(TaskQueue.java:17)
+	at arc.backend.sdl.SdlApplication.loop(SdlApplication.java:219)
+	at arc.backend.sdl.SdlApplication.<init>(SdlApplication.java:58)
+	at mindustry.desktop.DesktopLauncher.main(DesktopLauncher.java:53)
+Caused by: java.lang.IndexOutOfBoundsException
+	at java.base/java.nio.Buffer$1.apply(Unknown Source)
+	at java.base/java.nio.Buffer$1.apply(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions$4.apply(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions$4.apply(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Unknown Source)
+	at java.base/java.nio.Buffer.checkIndex(Unknown Source)
+	at java.base/java.nio.DirectByteBuffer.putInt(Unknown Source)
+	at arc.graphics.Pixmap.setRaw(Pixmap.java:628)
+	at mindustry.io.MapIO$2.setBlock(MapIO.java:103)
+	at mindustry.io.SaveVersion.readMap(SaveVersion.java:391)
+	at mindustry.io.MapIO.lambda$generatePreview$1(MapIO.java:113)
+	at mindustry.io.SaveFileReader.lambda$readRegion$0(SaveFileReader.java:91)
+	at mindustry.io.SaveFileReader.readChunk(SaveFileReader.java:137)
+	at mindustry.io.SaveFileReader.readRegion(SaveFileReader.java:91)
+	... 7 more
+
+[E] Failed to generate preview!: java.io.IOException: Error reading region "preview_map".
+	at mindustry.io.SaveFileReader.readRegion(SaveFileReader.java:93)
+	at mindustry.io.MapIO.generatePreview(MapIO.java:113)
+	at mindustry.maps.Maps.createNewPreview(Maps.java:422)
+	at mindustry.maps.Maps.lambda$createAllPreviews$14(Maps.java:408)
+	at arc.util.TaskQueue.run(TaskQueue.java:17)
+	at arc.backend.sdl.SdlApplication.loop(SdlApplication.java:219)
+	at arc.backend.sdl.SdlApplication.<init>(SdlApplication.java:58)
+	at mindustry.desktop.DesktopLauncher.main(DesktopLauncher.java:53)
+Caused by: java.lang.IndexOutOfBoundsException
+	at java.base/java.nio.Buffer$1.apply(Unknown Source)
+	at java.base/java.nio.Buffer$1.apply(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions$4.apply(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions$4.apply(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Unknown Source)
+	at java.base/java.nio.Buffer.checkIndex(Unknown Source)
+	at java.base/java.nio.DirectByteBuffer.putInt(Unknown Source)
+	at arc.graphics.Pixmap.setRaw(Pixmap.java:628)
+	at mindustry.io.MapIO$2.setBlock(MapIO.java:103)
+	at mindustry.io.SaveVersion.readMap(SaveVersion.java:391)
+	at mindustry.io.MapIO.lambda$generatePreview$1(MapIO.java:113)
+	at mindustry.io.SaveFileReader.lambda$readRegion$0(SaveFileReader.java:91)
+	at mindustry.io.SaveFileReader.readChunk(SaveFileReader.java:137)
+	at mindustry.io.SaveFileReader.readRegion(SaveFileReader.java:91)
+	... 7 more
+
+[E] Failed to generate preview!: java.io.IOException: Error reading region "preview_map".
+	at mindustry.io.SaveFileReader.readRegion(SaveFileReader.java:93)
+	at mindustry.io.MapIO.generatePreview(MapIO.java:113)
+	at mindustry.maps.Maps.createNewPreview(Maps.java:422)
+	at mindustry.maps.Maps.lambda$createAllPreviews$14(Maps.java:408)
+	at arc.util.TaskQueue.run(TaskQueue.java:17)
+	at arc.backend.sdl.SdlApplication.loop(SdlApplication.java:219)
+	at arc.backend.sdl.SdlApplication.<init>(SdlApplication.java:58)
+	at mindustry.desktop.DesktopLauncher.main(DesktopLauncher.java:53)
+Caused by: java.lang.IndexOutOfBoundsException
+	at java.base/java.nio.Buffer$1.apply(Unknown Source)
+	at java.base/java.nio.Buffer$1.apply(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions$4.apply(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions$4.apply(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Unknown Source)
+	at java.base/java.nio.Buffer.checkIndex(Unknown Source)
+	at java.base/java.nio.DirectByteBuffer.putInt(Unknown Source)
+	at arc.graphics.Pixmap.setRaw(Pixmap.java:628)
+	at mindustry.io.MapIO$2.setBlock(MapIO.java:103)
+	at mindustry.io.SaveVersion.readMap(SaveVersion.java:391)
+	at mindustry.io.MapIO.lambda$generatePreview$1(MapIO.java:113)
+	at mindustry.io.SaveFileReader.lambda$readRegion$0(SaveFileReader.java:91)
+	at mindustry.io.SaveFileReader.readChunk(SaveFileReader.java:137)
+	at mindustry.io.SaveFileReader.readRegion(SaveFileReader.java:91)
+	... 7 more
+
+[E] Failed to generate preview!: java.io.IOException: Error reading region "preview_map".
+	at mindustry.io.SaveFileReader.readRegion(SaveFileReader.java:93)
+	at mindustry.io.MapIO.generatePreview(MapIO.java:113)
+	at mindustry.maps.Maps.createNewPreview(Maps.java:422)
+	at mindustry.maps.Maps.lambda$createAllPreviews$14(Maps.java:408)
+	at arc.util.TaskQueue.run(TaskQueue.java:17)
+	at arc.backend.sdl.SdlApplication.loop(SdlApplication.java:219)
+	at arc.backend.sdl.SdlApplication.<init>(SdlApplication.java:58)
+	at mindustry.desktop.DesktopLauncher.main(DesktopLauncher.java:53)
+Caused by: java.lang.IndexOutOfBoundsException
+	at java.base/java.nio.Buffer$1.apply(Unknown Source)
+	at java.base/java.nio.Buffer$1.apply(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions$4.apply(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions$4.apply(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Unknown Source)
+	at java.base/java.nio.Buffer.checkIndex(Unknown Source)
+	at java.base/java.nio.DirectByteBuffer.putInt(Unknown Source)
+	at arc.graphics.Pixmap.setRaw(Pixmap.java:628)
+	at mindustry.io.MapIO$2.setBlock(MapIO.java:103)
+	at mindustry.io.SaveVersion.readMap(SaveVersion.java:391)
+	at mindustry.io.MapIO.lambda$generatePreview$1(MapIO.java:113)
+	at mindustry.io.SaveFileReader.lambda$readRegion$0(SaveFileReader.java:91)
+	at mindustry.io.SaveFileReader.readChunk(SaveFileReader.java:137)
+	at mindustry.io.SaveFileReader.readRegion(SaveFileReader.java:91)
+	... 7 more
+
+[E] Failed to generate preview!: java.io.IOException: Error reading region "preview_map".
+	at mindustry.io.SaveFileReader.readRegion(SaveFileReader.java:93)
+	at mindustry.io.MapIO.generatePreview(MapIO.java:113)
+	at mindustry.maps.Maps.createNewPreview(Maps.java:422)
+	at mindustry.maps.Maps.lambda$createAllPreviews$14(Maps.java:408)
+	at arc.util.TaskQueue.run(TaskQueue.java:17)
+	at arc.backend.sdl.SdlApplication.loop(SdlApplication.java:219)
+	at arc.backend.sdl.SdlApplication.<init>(SdlApplication.java:58)
+	at mindustry.desktop.DesktopLauncher.main(DesktopLauncher.java:53)
+Caused by: java.lang.IndexOutOfBoundsException
+	at java.base/java.nio.Buffer$1.apply(Unknown Source)
+	at java.base/java.nio.Buffer$1.apply(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions$4.apply(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions$4.apply(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Unknown Source)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Unknown Source)
+	at java.base/java.nio.Buffer.checkIndex(Unknown Source)
+	at java.base/java.nio.DirectByteBuffer.putInt(Unknown Source)
+	at arc.graphics.Pixmap.setRaw(Pixmap.java:628)
+	at mindustry.io.MapIO$2.setBlock(MapIO.java:103)
+	at mindustry.io.SaveVersion.readMap(SaveVersion.java:391)
+	at mindustry.io.MapIO.lambda$generatePreview$1(MapIO.java:113)
+	at mindustry.io.SaveFileReader.lambda$readRegion$0(SaveFileReader.java:91)
+	at mindustry.io.SaveFileReader.readChunk(SaveFileReader.java:137)
+	at mindustry.io.SaveFileReader.readRegion(SaveFileReader.java:91)
+	... 7 more
+
+[E] Failed to fetch community servers: java.net.UnknownHostException: cdn.jsdelivr.net
+	at java.base/sun.nio.ch.NioSocketImpl.connect(Unknown Source)
+	at java.base/java.net.SocksSocketImpl.connect(Unknown Source)
+	at java.base/java.net.Socket.connect(Unknown Source)
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(Unknown Source)
+	at java.base/sun.net.NetworkClient.doConnect(Unknown Source)
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at java.base/sun.net.www.http.HttpClient.openServer(Unknown Source)
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(Unknown Source)
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(Unknown Source)
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(Unknown Source)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(Unknown Source)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(Unknown Source)
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(Unknown Source)
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.connect(Unknown Source)
+	at arc.util.Http$HttpRequest.block(Http.java:294)
+	at arc.util.Http$HttpRequest.lambda$submit$0(Http.java:240)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source)
+	at java.base/java.util.concurrent.FutureTask.run(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)
+
+[I] [cryon] CrossModSupport: install() called
+[I] [Cryon] Loaded core-pioneer loadout from file
+[I] [HeatBoost] Injected 'cryon-spiral' | heatCapacity=4.0 maxBoost=1.0x
+[I] [HeatBoost] Injected 'cryon-torrent' | heatCapacity=4.0 maxBoost=1.0x
+[I] [MeltingDrill] Injected 'cryon-melting-drill' | hpCost=5.0 explodeChance=5% radius=60.0 damage=150.0
+[I] [DeuteriumReactor] Injected 'cryon-deuterium-reactor' | output=cryon-tritium amount=0.125/tick
+[I] [CryonDebug] hasGrid=true sectorCount=93
+[W] [cryon] safety: replaced null uiIcon for 'sector-17' (type=)
+[W] [cryon] safety: replaced null uiIcon for 'sector-66' (type=)
+[I] [cryon] safety: replaced 2 null uiIcons
+[I] [cryon] CrossModSupport: found=0 replaced=0
+[I] [cryon] cleared databaseTabs of 271 contents
+[I] [cryon] cleaned shownPlanets of 141 contents
+[I] [cryon] mod root = D:/Downloads 2/mindustry-windows-64-bit/mindustry-windows-64-bit, content root = D:/Downloads 2/mindustry-windows-64-bit/mindustry-windows-64-bit/content, exists = true
+[I] [cryon] Indexed directory assignments for 17 content files
+[I] [cryon] contentDirIndex[ferrum] = null
+[I] [cryon] contentDirIndex[aeolian-drill] = aravis
+[I] [cryon] contentDirIndex[core-conquest] = aravis
+[I] [cryon] contentDirIndex[aeolian-sand] = aravis
+[I] [cryon] contentDirIndex[red-sand] = aravis
+[I] [cryon] Tech tree loaded
+[I] [cryon] mod root = D:/Downloads 2/mindustry-windows-64-bit/mindustry-windows-64-bit, content root = D:/Downloads 2/mindustry-windows-64-bit/mindustry-windows-64-bit/content, exists = true
+[I] [cryon] Indexed directory assignments for 17 content files
+[I] [cryon] contentDirIndex[ferrum] = null
+[I] [cryon] contentDirIndex[aeolian-drill] = aravis
+[I] [cryon] contentDirIndex[core-conquest] = aravis
+[I] [cryon] contentDirIndex[aeolian-sand] = aravis
+[I] [cryon] contentDirIndex[red-sand] = aravis
+[I] [cryon] Tech tree loaded
+[I] Total time to load: 10918ms
+[E] java.net.UnknownHostException: api.github.com
+[I] [CryonTechTree] Refreshing loadout cache...
+[I] [CryonTechTree] Loadout refresh complete

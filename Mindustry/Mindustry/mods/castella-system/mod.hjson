@@ -1,0 +1,8 @@
+name: "castella-system"
+displayName: "Castella"
+author: JadeTheVessel
+description: "Adds a new star system, the Castella System. WIP"
+version: "alpha 0.1"
+minGameVersion: "150.1"
+dependencies: [ ]
+hidden: true
